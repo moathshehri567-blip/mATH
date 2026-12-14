@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة الأفلام والمسلسلات</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #141414; color: #ffffff; }
+    
+    /* الشريط العلوي */
+    header { background-color: #000000; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { color: #fff; text-decoration: none; font-weight: bold; font-size: 16px; transition: 0.3s; }
+    .nav-links a:hover { color: #e50914; }
+    .auth-buttons { display: flex; gap: 10px; }
+    .btn { padding: 8px 16px; border-radius: 5px; border: none; cursor: pointer; font-weight: bold; font-size: 14px; }
+    .btn-login { background-color: transparent; color: #fff; border: 1px solid #fff; }
+    .btn-register { background-color: #e50914; color: #fff; }
+
+    /* المحتوى الرئيسي */
+    .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    h1 { margin-bottom: 25px; font-size: 26px; border-right: 4px solid #e50914; padding-right: 12px; }
+
+    /* شبكة الأفلام */
+    .movies-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .movie-card { background-color: #1f1f1f; border-radius: 10px; overflow: hidden; transition: transform 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+    .movie-card:hover { transform: translateY(-8px); }
+    .movie-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .movie-info { padding: 15px; text-align: center; }
+    .movie-info h2 { font-size: 20px; margin-bottom: 10px; }
+    .watch-btn { display: inline-block; background-color: #e50914; color: #fff; padding: 8px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; margin-top: 5px; }
+    .watch-btn:hover { background-color: #b20710; }
+  </style>
+</head>
+<body>
+
+  <!-- القائمة العلوية -->
+  <header>
+    <div class="nav-links">
+      <a href="#home">الصفحة الرئيسية</a>
+      <a href="#series">مسلسل</a>
+      <a href="#movies">فلم</a>
+    </div>
+        <div class="auth-buttons">
+      <a href="https://my1-nqqd.onrender.com/" class="btn btn-login" style="text-decoration: none;">تسجيل دخول</a>
+      <a href="https://my1-nqqd.onrender.com/register" class="btn btn-register" style="text-decoration: none;">إنشاء حساب</a>
+    </div>
+
+  </header>
+
+  <!-- قائمة الأفلام -->
+  <div class="container">
+    <h1>أحدث الأفلام المضافة</h1>
+    <div class="movies-grid">
+      
+      <!-- بطاقة FNAF 2 -->
+      <div class="movie-card">
+        <img src="https://google.com" alt="fnaf 2">
+        <div class="movie-info">
+          <h2>fnaf 2</h2>
+          <a href="#" class="watch-btn" onclick="alert('تشغيل فيلم fnaf 2')">مشاهدة الآن</a>
+        </div>
+      </div>
+
+      <!-- بطاقة Zootopia 1 -->
+      <div class="movie-card">
+        <img src="https://google.com" alt="فيلم zootopia 1">
+        <div class="movie-info">
+          <h2>فيلم zootopia 1</h2>
+          <a href="#" class="watch-btn" onclick="alert('تشغيل فيلم zootopia 1')">مشاهدة الآن</a>
+        </div>
+      </div>
+
+      <!-- بطاقة Zootopia 2 -->
+      <div class="movie-card">
+        <img src="https://google.com" alt="فيلم zootopia 2">
+        <div class="movie-info">
+          <h2>فيلم zootopia 2</h2>
+          <a href="#" class="watch-btn" onclick="alert('تشغيل فيلم zootopia 2')">مشاهدة الآن</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- كود ربط الموقع مع ديسكورد -->
+  <script type="module">
+    import { DiscordSDK } from "https://esm.sh";
+
+    // ضع رقم تطبيقك (Application ID) هنا مكان الكلمة العربية
+    const discordSdk = new DiscordSDK("ضع_هنا_رقم_تطبيقك");
+
+    async function setup() {
+      await discordSdk.ready();
+      console.log("الموقع يعمل بنجاح داخل ديسكورد!");
+    }
+
+    setup();
+  </script>
+
+</body>
+</html>
