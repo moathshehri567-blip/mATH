@@ -86,9 +86,11 @@
 
   <!-- كود ربط الموقع مع ديسكورد -->
   <script type="module">
+    import { DiscordSDK } from "https://esm.sh"
     window.openExternal = async function(url) {
   await discordSdk.commands.openExternalLink({ url: url });
-    import { DiscordSDK } from "https://esm.sh"
+};
+
       };
 
     // ضع رقم تطبيقك (Application ID) هنا مكان الكلمة العربية
